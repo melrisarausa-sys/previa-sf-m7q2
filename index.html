@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sirlene Fidelis | Psicóloga Clínica em Alfenas e online</title>
+<meta name="description" content="Psicoterapia para adultos, adolescentes e crianças com a psicóloga Sirlene Fidelis. Presencial em Alfenas (MG) e online.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#9b9c93">
+<link rel="icon" href="images/monograma.webp" type="image/webp">
+<link rel="preload" href="images/hero.webp" media="(max-width:899px)" as="image" type="image/webp">
+<link rel="preload" href="images/hero-desktop.webp" media="(min-width:900px)" as="image" type="image/webp">
+<style>
+@font-face{font-family:"Tenor Sans";font-weight:400;font-display:swap;src:url(fonts/tenor-sans-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Roboto";font-weight:300;font-display:swap;src:url(fonts/roboto-latin-300-normal.woff2) format("woff2")}
+@font-face{font-family:"Roboto";font-weight:400;font-display:swap;src:url(fonts/roboto-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Roboto";font-weight:500;font-display:swap;src:url(fonts/roboto-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Roboto";font-weight:700;font-display:swap;src:url(fonts/roboto-latin-700-normal.woff2) format("woff2")}
+:root{
+  --verde:#9b9c93;
+  --menta:#e1d7cd;
+  --claro:#f5ece3;
+  --ouro:linear-gradient(115deg,#d9cbb3 0%,#f0e8da 34%,#ddd0ba 66%,#ebe2d2 100%);
+  --ouro-s:#d9ccb4;
+  --texto:#9b9c93;--fundo:#9b9c93;
+  --titulo:"Tenor Sans",Georgia,serif;
+  --corpo:"Roboto",Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:var(--corpo);color:var(--texto);background:var(--claro);line-height:1.7;font-size:17px;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--titulo);font-weight:400;line-height:1.22;letter-spacing:.02em;text-wrap:balance}
+p,li,.resp,.card,.contato strong{text-wrap:pretty}
+.quote,.lead,.final p,.center p{text-wrap:balance}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+section{padding:clamp(64px,9vw,112px) 0;position:relative}
+
+/* superfícies */
+.s-verde{background:var(--verde);color:#fff}
+.s-menta{background:var(--menta)}
+.s-claro{background:var(--claro)}
+.s-verde h2,.s-verde h3{color:#fff}
+.s-menta h2,.s-claro h2,.s-menta h3,.s-claro h3{color:var(--verde)}
+
+/* etiqueta */
+.tag{display:inline-flex;align-items:center;font-family:var(--corpo);font-weight:700;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;margin-bottom:18px}
+.s-verde .tag{color:#9b9c93}
+.s-menta .tag,.s-claro .tag{color:var(--verde)}
+h2{font-size:clamp(1.6rem,3.6vw,2.55rem);margin-bottom:22px}
+.lead{font-size:1.08rem;max-width:62ch}
+.s-verde .lead,.s-verde p{color:rgba(255,255,255,.9)}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 30px;border-radius:999px;font-family:var(--corpo);font-weight:700;font-size:1rem;text-decoration:none;transition:transform .25s,box-shadow .25s,background .25s;cursor:pointer;border:0;line-height:1.2;text-align:center}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.btn-ouro{background:var(--ouro);color:#9b9c93;box-shadow:0 0 0 4px rgba(217,204,180,.28)}
+.btn-ouro:hover{transform:translateY(-2px);box-shadow:0 0 0 6px rgba(217,204,180,.35)}
+.btn-verde{background:var(--verde);color:#fff;box-shadow:0 0 0 4px rgba(155,156,147,.16)}
+.btn-verde:hover{transform:translateY(-2px);box-shadow:0 0 0 6px rgba(155,156,147,.22)}
+.btn-borda{background:transparent;color:#fff;border:1.5px solid var(--ouro-s);box-shadow:0 0 0 4px rgba(217,204,180,.14)}
+.btn-borda:hover{background:rgba(217,204,180,.14);transform:translateY(-2px)}
+.btn svg{width:20px;height:20px;flex:none}
+
+/* header */
+header{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(155,156,147,.96);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid rgba(217,204,180,.45)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
+.brand img{width:46px;height:44px;object-fit:contain}
+.brand .mb{display:none}
+.brand span{font-family:var(--titulo);font-weight:400;letter-spacing:.08em;font-size:.95rem;color:#9b9c93;white-space:nowrap}
+.nav .btn{padding:11px 22px;font-size:.92rem;white-space:nowrap}
+
+/* hero */
+.hero{padding:140px 0 clamp(56px,8vw,96px)}
+.hero-grid{display:grid;gap:44px;align-items:center}
+.hero h1{font-size:clamp(1.85rem,4.6vw,3.2rem);color:#fff;margin-bottom:22px}
+.quote{font-style:italic;color:#9b9c93;font-size:1.05rem;margin-bottom:18px;max-width:46ch}
+.hero .lead{margin-bottom:30px}
+.hero-meta{display:flex;flex-direction:column;gap:4px;margin-top:34px}
+.hero-meta strong{font-family:var(--titulo);font-weight:400;font-size:1.3rem;letter-spacing:.06em;color:#9b9c93;line-height:1.25}
+.hero-meta span{font-size:1rem;color:#fff}
+.hero-meta small{font-size:.92rem;color:rgba(255,255,255,.8);letter-spacing:.04em}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px}
+
+/* moldura de foto */
+.frame{position:relative;border-radius:28px;background:var(--menta);aspect-ratio:4/5;max-width:470px;width:100%;margin-inline:auto}
+.frame::after{content:"";position:absolute;inset:0;border:1.5px solid var(--ouro-s);border-radius:28px;transform:translate(14px,14px);pointer-events:none;z-index:0}
+.frame .box{position:absolute;inset:0;border-radius:28px;overflow:hidden;background:var(--menta);z-index:1}
+.frame img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.frame.escura .box,.frame.escura{background:var(--verde)}
+.frame.quadrada{aspect-ratio:1/1}
+
+/* split */
+.split{display:grid;gap:48px;align-items:center}
+
+/* pílulas */
+.pills{list-style:none;display:grid;gap:12px;margin:26px 0}
+.pills li{display:flex;align-items:center;gap:14px;background:#fdf9f5;border-radius:999px;padding:14px 22px;box-shadow:0 6px 18px rgba(155,156,147,.07);font-size:.98rem;line-height:1.45}
+.pills li::before{content:"";flex:none;width:11px;height:11px;border-radius:50%;background:var(--ouro);box-shadow:0 0 0 4px rgba(217,204,180,.25)}
+
+/* cards */
+.grid{display:grid;gap:18px}
+.card{border-radius:22px;padding:28px;position:relative}
+.s-verde .card{background:rgba(255,255,255,.06);border:1px solid rgba(217,204,180,.38)}
+.s-menta .card,.s-claro .card{background:#fff;border:1px solid rgba(155,156,147,.12);box-shadow:0 10px 26px rgba(155,156,147,.07)}
+.card h3{font-size:1.08rem;margin-bottom:10px}
+.card p{font-size:.97rem}
+.s-menta .card p,.s-claro .card p{color:var(--texto)}
+.num{font-family:var(--titulo);font-weight:400;font-size:2.3rem;line-height:1;margin-bottom:14px;background:var(--ouro);-webkit-background-clip:text;background-clip:text;color:transparent}
+.s-menta .num{background:none;color:var(--verde);-webkit-text-fill-color:var(--verde)}
+.mini{padding:20px 22px;display:flex;gap:14px;align-items:flex-start;font-size:.98rem;line-height:1.5}
+.mini::before{content:"";flex:none;width:9px;height:9px;margin-top:8px;border-radius:50%;background:var(--ouro)}
+.s-claro .mini{background:#fff}
+
+/* chips */
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 4px}
+.chip{border:1.5px solid var(--ouro-s);border-radius:999px;padding:8px 18px;font-size:.88rem;font-weight:700;letter-spacing:.03em}
+.s-claro .chip,.s-menta .chip{color:var(--verde);background:rgba(255,255,255,.7)}
+.s-verde .chip{color:#fff;background:rgba(255,255,255,.07)}
+
+/* abordagem */
+.abordagem{display:grid;gap:40px;align-items:center}
+.abordagem .selo{width:min(280px,60%);margin-inline:auto;opacity:.96}
+.abordagem p+p{margin-top:16px}
+.abordagem .btn{margin-top:30px}
+
+/* sobre */
+.sobre p{margin-bottom:16px;max-width:60ch}
+
+/* FAQ */
+.faq{max-width:820px;margin:34px auto 0}
+.faq details{background:#fff;border-radius:18px;margin-bottom:12px;border:1px solid rgba(155,156,147,.12);box-shadow:0 6px 16px rgba(155,156,147,.05)}
+.faq summary{list-style:none;cursor:pointer;padding:20px 60px 20px 24px;font-weight:700;color:var(--verde);position:relative;line-height:1.45}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:22px;top:50%;transform:translateY(-50%);width:28px;height:28px;border-radius:50%;background:var(--verde);color:#fff;display:grid;place-items:center;font-size:1.2rem;line-height:1;font-weight:400;transition:transform .25s}
+.faq details[open] summary::after{content:"–"}
+.faq summary:focus-visible{outline:3px solid var(--verde);outline-offset:-3px;border-radius:18px}
+.faq .resp{padding:0 24px 22px;font-size:.99rem}
+.center{text-align:center}
+.center .tag{justify-content:center}
+
+/* CTA final */
+.final{text-align:center}
+.final .selo{width:150px;margin:0 auto 26px}
+.final h2{max-width:20ch;margin-inline:auto}
+.final p{max-width:54ch;margin:0 auto 32px}
+
+/* contato */
+.contatos{display:grid;gap:14px;margin-top:34px}
+.contato{display:flex;flex-direction:column;gap:2px;padding:22px 24px;border:1px solid rgba(217,204,180,.45);border-radius:20px;background:rgba(255,255,255,.05);text-decoration:none;transition:background .25s,transform .25s;overflow-wrap:anywhere}
+.contato:hover{background:rgba(217,204,180,.14);transform:translateY(-2px)}
+.contato small{font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;color:#9b9c93;font-weight:700}
+.contato strong{font-size:1.02rem;color:#fff;font-weight:700}
+
+/* rodapé */
+footer{background:var(--verde);color:rgba(255,255,255,.88);border-top:1px solid rgba(217,204,180,.5);padding:46px 0 96px;text-align:center;font-size:.9rem}
+footer img{width:210px;margin:0 auto 18px}
+footer p{margin-top:6px}
+footer a{color:#9b9c93;text-decoration:underline;text-underline-offset:3px}
+.cred{margin-top:18px;font-size:.85rem;opacity:.9}
+
+/* whatsapp flutuante */
+.flutua{position:fixed;right:18px;bottom:18px;z-index:60;transition:opacity .3s,transform .3s}
+.flutua.some{opacity:0;transform:translateY(16px);pointer-events:none}
+
+/* movimento */
+.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.js .reveal.in{opacity:1;transform:none}
+.js .reveal.d1{transition-delay:.1s}.js .reveal.d2{transition-delay:.2s}.js .reveal.d3{transition-delay:.3s}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .reveal{opacity:1;transform:none;transition:none}
+  .btn,.contato,.flutua{transition:none}
+}
+
+/* breakpoints */
+@media (min-width:640px){
+  .grid.g2{grid-template-columns:repeat(2,1fr)}
+  .grid.g3{grid-template-columns:repeat(2,1fr)}
+  .contatos{grid-template-columns:repeat(2,1fr)}
+}
+@media (min-width:900px){
+  .hero-grid{grid-template-columns:1.1fr .9fr;gap:64px}
+  .split{grid-template-columns:.9fr 1.1fr;gap:72px}
+  .split.inv{grid-template-columns:1.1fr .9fr}
+  .abordagem{grid-template-columns:1.25fr .75fr}
+  .grid.g3{grid-template-columns:repeat(3,1fr)}
+  .grid.g5{grid-template-columns:repeat(6,1fr)}
+  .grid.g5 .card{grid-column:span 2}
+  .grid.g5 .card:nth-child(4){grid-column:2 / span 2}
+  .grid.g5 .card:nth-child(5){grid-column:4 / span 2}
+  .contatos{grid-template-columns:repeat(4,1fr)}
+  .pills li{border-radius:999px}
+}
+@media (max-width:480px){
+  body{font-size:16px}
+  .brand{gap:9px;min-width:0}.brand span{display:block;font-size:.72rem;letter-spacing:.07em;line-height:1.25}.brand .mb{display:inline}.brand img{width:38px;height:36px}.nav{gap:10px}
+  .nav .btn{padding:10px 18px;font-size:.88rem}
+  .hero{padding-top:118px}
+  .btn{width:100%}
+  .nav .btn{width:auto}
+  .flutua{right:14px;bottom:14px}
+  .frame::after{transform:translate(9px,9px)}
+  .wrap{width:min(1120px,100% - 34px)}
+}
+
+
+/* hero no celular/tablet: foto em tela cheia no topo, com degradê até o verde e texto por cima */
+@media (max-width:899px){
+  .hero{padding:72px 0 56px}
+  .hero-grid{gap:0}
+  .hero .frame{order:-1;width:100vw;max-width:none;margin-left:calc(50% - 50vw);margin-right:0;border-radius:0;aspect-ratio:auto;height:min(122vw,720px);background:var(--menta)}
+  .hero .frame .box{border-radius:0}
+  .hero .frame img{object-position:center top}
+  .hero .frame::after{inset:auto 0 0 0;height:58%;border:0;border-radius:0;transform:none;background:linear-gradient(to bottom,rgba(155,156,147,0) 0%,rgba(155,156,147,.72) 55%,#9b9c93 92%);z-index:2}
+  .hero-grid>div:first-child{position:relative;z-index:3;margin-top:-120px;text-align:center}
+  .hero .tag{justify-content:center}
+  .hero .quote,.hero .lead{margin-inline:auto}
+  .hero .cta-row{justify-content:center}
+  .hero-meta{align-items:center}
+}
+
+/* quando procurar: pílulas em grade, com pulsação (só roda quando visível) */
+.pills-grid{margin:34px 0 36px}
+@keyframes pulsaPonto{0%{box-shadow:0 0 0 0 rgba(217,204,180,.65);transform:scale(1)}70%{box-shadow:0 0 0 11px rgba(217,204,180,0);transform:scale(1.18)}100%{box-shadow:0 0 0 0 rgba(217,204,180,0);transform:scale(1)}}
+@keyframes pulsaPilula{0%,100%{transform:scale(1);box-shadow:0 6px 18px rgba(155,156,147,.07),0 0 0 0 rgba(217,204,180,0)}50%{transform:scale(1.02);box-shadow:0 12px 28px rgba(155,156,147,.13),0 0 0 3px rgba(217,204,180,.38)}}
+.js .pills li{animation:pulsaPilula 3.4s ease-in-out infinite;animation-play-state:paused}
+.js .pills li::before{animation:pulsaPonto 2.1s ease-out infinite;animation-play-state:paused}
+.js .pills.vivo li,.js .pills.vivo li::before{animation-play-state:running}
+.pills li:nth-child(2),.pills li:nth-child(2)::before{animation-delay:.35s}
+.pills li:nth-child(3),.pills li:nth-child(3)::before{animation-delay:.7s}
+.pills li:nth-child(4),.pills li:nth-child(4)::before{animation-delay:1.05s}
+.pills li:nth-child(5),.pills li:nth-child(5)::before{animation-delay:1.4s}
+.pills li:nth-child(6),.pills li:nth-child(6)::before{animation-delay:1.75s}
+@media (min-width:760px){.pills-grid{grid-template-columns:repeat(2,1fr);gap:16px 18px}}
+@media (prefers-reduced-motion:reduce){.js .pills li,.js .pills li::before{animation:none}}
+
+/* botões pulsando (anel que se expande + respiração leve); só roda quando o botão está na tela */
+.btn{position:relative;--pulso:rgba(217,204,180,.6)}
+.btn-verde{--pulso:rgba(155,156,147,.5)}
+.btn::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none}
+@keyframes anelBtn{0%{box-shadow:0 0 0 0 var(--pulso)}80%,100%{box-shadow:0 0 0 17px rgba(0,0,0,0)}}
+@keyframes respiraBtn{0%,100%{scale:1}50%{scale:1.035}}
+.js .btn{animation:respiraBtn 2.2s ease-in-out infinite;animation-play-state:paused}
+.js .btn::after{animation:anelBtn 2.2s ease-out infinite;animation-play-state:paused}
+.js .btn.vivo,.js .btn.vivo::after{animation-play-state:running}
+.cta-centro{display:flex;justify-content:center}
+@media (max-width:480px){@keyframes anelBtn{0%{box-shadow:0 0 0 0 var(--pulso)}80%,100%{box-shadow:0 0 0 11px rgba(0,0,0,0)}}}
+@media (prefers-reduced-motion:reduce){.js .btn,.js .btn::after{animation:none}}
+
+/* Para quem: chips pulsando + carrossel flutuante (um entra, outro sai) */
+.carrossel{margin-top:34px;overflow:hidden;padding:12px 0 18px;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 7%,#000 93%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 7%,#000 93%,transparent 100%)}
+.trilho{display:flex;width:max-content}
+.trilho .card{align-items:center;flex:none;width:300px;margin-right:18px;box-shadow:0 10px 26px rgba(155,156,147,.09)}
+@keyframes flutuaTrilho{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.js .trilho{animation:flutuaTrilho 50s linear infinite;animation-play-state:paused}
+.js .carrossel.vivo .trilho{animation-play-state:running}
+.js .carrossel:hover .trilho{animation-play-state:paused}
+@keyframes pulsaChip{0%,100%{transform:scale(1);box-shadow:0 0 0 0 rgba(217,204,180,.55)}50%{transform:scale(1.06);box-shadow:0 0 0 9px rgba(217,204,180,0)}}
+.js .chip{animation:pulsaChip 2.4s ease-in-out infinite;animation-play-state:paused}
+.js .chips.vivo .chip{animation-play-state:running}
+.js .chips .chip:nth-child(2){animation-delay:.3s}.js .chips .chip:nth-child(3){animation-delay:.6s}
+@media (max-width:640px){.trilho .card{width:248px;margin-right:14px}.js .trilho{animation-duration:42s}}
+@media (prefers-reduced-motion:reduce){
+  .js .trilho,.js .chip{animation:none}
+  .carrossel{overflow-x:auto;-webkit-mask-image:none;mask-image:none}
+  .trilho .card[aria-hidden="true"]{display:none}
+}
+
+/* 3 carrosséis: direita→esquerda, esquerda→direita, direita→esquerda */
+.carrosseis{margin-top:26px}
+.carrosseis .carrossel{margin-top:0;padding:8px 0}
+@keyframes flutuaTrilho{from{transform:translateX(0)}to{transform:translateX(-25%)}}
+.js .trilho{animation-duration:34s;animation-direction:normal}
+.js .c2 .trilho{animation-direction:reverse;animation-duration:38s}
+.js .c3 .trilho{animation-duration:42s}
+@media (max-width:640px){.js .trilho{animation-duration:26s}.js .c2 .trilho{animation-duration:30s}.js .c3 .trilho{animation-duration:34s}}
+@media (prefers-reduced-motion:reduce){.carrosseis .trilho .card[aria-hidden="true"]{display:none}}
+/* Avaliação: foto em cima, texto embaixo, botão no meio */
+#avaliacao .abordagem{grid-template-columns:1fr;justify-items:center;text-align:center;gap:34px}
+#avaliacao .abordagem .frame{order:-1;width:min(360px,80%)}
+#avaliacao .abordagem>div:not(.frame){max-width:640px}
+#avaliacao .abordagem .btn{margin-top:30px}
+
+/* Como funciona: cantos assimétricos, número em círculo verde pulsando */
+#como-funciona .card{border-radius:0 32px 0 32px;display:grid;grid-template-columns:auto 1fr;column-gap:16px;row-gap:14px;align-items:center;align-content:start}
+#como-funciona .num{width:50px;height:50px;margin:0;border-radius:50%;display:grid;place-items:center;background:var(--verde);color:#fff;-webkit-text-fill-color:#fff;font-size:1.15rem;letter-spacing:.02em}
+#como-funciona .card h3{margin:0}
+#como-funciona .card p{grid-column:1 / -1}
+@keyframes pulsaNum{0%{box-shadow:0 0 0 0 rgba(155,156,147,.55);transform:scale(1)}70%{box-shadow:0 0 0 14px rgba(155,156,147,0);transform:scale(1.08)}100%{box-shadow:0 0 0 0 rgba(155,156,147,0);transform:scale(1)}}
+.js #como-funciona .num{animation:pulsaNum 2.2s ease-out infinite;animation-play-state:paused}
+.js #como-funciona .grid.vivo .num{animation-play-state:running}
+.js #como-funciona .card:nth-child(2) .num{animation-delay:.25s}.js #como-funciona .card:nth-child(3) .num{animation-delay:.5s}.js #como-funciona .card:nth-child(4) .num{animation-delay:.75s}.js #como-funciona .card:nth-child(5) .num{animation-delay:1s}
+@media (prefers-reduced-motion:reduce){.js #como-funciona .num{animation:none}}
+
+/* Como funciona: o card vem para a frente só quando recebe mouse ou toque */
+.js #como-funciona .card{transition:opacity .8s ease,transform .8s ease,translate .3s ease,scale .3s ease,box-shadow .3s ease;transition-delay:0s,0s,0s,0s,0s}
+.js #como-funciona .card.d1{transition-delay:.1s,.1s,0s,0s,0s}
+.js #como-funciona .card.d2{transition-delay:.2s,.2s,0s,0s,0s}
+@media (hover:hover){#como-funciona .card:hover{translate:0 -10px;scale:1.04;z-index:2;box-shadow:0 24px 44px rgba(155,156,147,.2)}}
+#como-funciona .card.toque{translate:0 -10px;scale:1.04;z-index:2;box-shadow:0 24px 44px rgba(155,156,147,.2)}
+@media (prefers-reduced-motion:reduce){#como-funciona .card{transition:none !important}#como-funciona .card:hover,#como-funciona .card.toque{translate:none;scale:none}}
+
+/* Benefícios: bolinhas pulsando + borda dourada mais grossa com brilho percorrendo o contorno */
+@property --ang{syntax:"<angle>";inherits:false;initial-value:0deg}
+#beneficios .card{border:2px solid rgba(217,204,180,.42)}
+#beneficios .card::after{content:"";position:absolute;inset:-2px;padding:2px;border-radius:inherit;pointer-events:none;
+  background:conic-gradient(from var(--ang),rgba(225,217,123,0) 0deg,rgba(225,217,123,0) 232deg,#d9ccb4 292deg,#f5ece3 330deg,rgba(225,217,123,0) 360deg);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
+@keyframes giraBorda{to{--ang:360deg}}
+.js #beneficios .card::after{animation:giraBorda 5s linear infinite;animation-play-state:paused}
+.js #beneficios .card:nth-child(2)::after{animation-delay:-1s}.js #beneficios .card:nth-child(3)::after{animation-delay:-2s}.js #beneficios .card:nth-child(4)::after{animation-delay:-3s}.js #beneficios .card:nth-child(5)::after{animation-delay:-4s}
+.js #beneficios .card::before{animation:pulsaPonto 2.1s ease-out infinite;animation-play-state:paused}
+.js #beneficios .card:nth-child(2)::before{animation-delay:.3s}.js #beneficios .card:nth-child(3)::before{animation-delay:.6s}.js #beneficios .card:nth-child(4)::before{animation-delay:.9s}.js #beneficios .card:nth-child(5)::before{animation-delay:1.2s}
+.js #beneficios .grid.vivo .card::after,.js #beneficios .grid.vivo .card::before{animation-play-state:running}
+@media (prefers-reduced-motion:reduce){.js #beneficios .card::after,.js #beneficios .card::before{animation:none}}
+
+/* Sobre: foto em cima no mobile + faixa dourada com palavras em movimento */
+#sobre{padding-bottom:0}
+.faixa{margin-top:clamp(48px,7vw,80px);overflow:hidden;background:var(--ouro);padding:17px 0}
+.faixa-trilho{display:flex;align-items:center;width:max-content}
+.faixa-trilho span{font-family:var(--titulo);font-weight:400;font-size:.98rem;letter-spacing:.14em;text-transform:uppercase;color:var(--verde);white-space:nowrap}
+.faixa-trilho i{flex:none;width:0;height:0;margin:0 clamp(22px,3vw,40px);border-left:11px solid var(--verde);border-top:7px solid transparent;border-bottom:7px solid transparent}
+@keyframes correFaixa{from{transform:translateX(0)}to{transform:translateX(-25%)}}
+.js .faixa-trilho{animation:correFaixa 30s linear infinite;animation-play-state:paused}
+.js .faixa.vivo .faixa-trilho{animation-play-state:running}
+@media (max-width:899px){#sobre .frame{order:-1}.js .faixa-trilho{animation-duration:24s}.faixa-trilho span{font-size:.86rem}}
+@media (prefers-reduced-motion:reduce){.js .faixa-trilho{animation:none}.faixa{overflow-x:auto}.faixa-trilho span[aria-hidden="true"]{display:none}.faixa-trilho span[aria-hidden="true"]+i{display:none}}
+
+/* Contato: cards pulsando */
+@keyframes pulsaContato{0%,100%{scale:1;box-shadow:0 0 0 0 rgba(217,204,180,0)}50%{scale:1.025;box-shadow:0 0 0 8px rgba(217,204,180,.2)}}
+.js .contato{animation:pulsaContato 2.8s ease-in-out infinite;animation-play-state:paused}
+.js .contatos.vivo .contato{animation-play-state:running}
+.js .contato:nth-child(2){animation-delay:.35s}.js .contato:nth-child(3){animation-delay:.7s}.js .contato:nth-child(4){animation-delay:1.05s}
+@media (prefers-reduced-motion:reduce){.js .contato{animation:none}}
+
+/* WhatsApp flutuante: foto dela + balão de conversa */
+.flutua .zap{display:flex;align-items:center;gap:14px;text-decoration:none}
+.zap-balao{position:relative;max-width:230px;padding:13px 16px;border-radius:18px 18px 4px 18px;background:#fff;color:var(--verde);font-size:.9rem;line-height:1.35;box-shadow:0 12px 30px rgba(0,0,0,.28)}
+.zap-balao b{display:block;font-size:.98rem}
+.zap-balao::after{content:"";position:absolute;right:-7px;bottom:12px;width:16px;height:16px;background:#fff;transform:rotate(45deg);border-radius:0 0 4px 0}
+.zap-foto{position:relative;flex:none;width:64px;height:64px;border-radius:50%;border:3px solid #25D366;background:var(--menta);box-shadow:0 10px 26px rgba(0,0,0,.3)}
+.zap-foto img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block}
+.zap-foto svg{position:absolute;right:-6px;bottom:-4px;width:26px;height:26px;padding:4px;border-radius:50%;background:#25D366;border:2px solid #fff;box-sizing:border-box}
+@keyframes anelZap{0%{box-shadow:0 0 0 0 rgba(37,211,102,.65),0 10px 26px rgba(0,0,0,.3)}80%,100%{box-shadow:0 0 0 16px rgba(37,211,102,0),0 10px 26px rgba(0,0,0,.3)}}
+.js .zap-foto{animation:anelZap 2.2s ease-out infinite}
+.flutua .zap:hover .zap-balao{transform:translateY(-2px)}
+.zap-balao{transition:transform .25s}
+@media (max-width:480px){.zap-balao{max-width:188px;font-size:.82rem;padding:11px 13px}.zap-foto{width:56px;height:56px}}
+@media (prefers-reduced-motion:reduce){.js .zap-foto{animation:none}}
+@media (min-width:900px){.hero-meta{width:fit-content;align-items:center}}
+
+/* balão menor */
+.flutua .zap{gap:10px}
+.zap-balao{max-width:168px;padding:9px 12px;border-radius:14px 14px 3px 14px;font-size:.78rem;line-height:1.3}
+.zap-balao b{font-size:.84rem}
+.zap-balao::after{width:12px;height:12px;right:-5px;bottom:9px}
+.zap-foto{width:52px;height:52px;border-width:2.5px}
+.zap-foto svg{width:22px;height:22px;padding:3px;right:-5px;bottom:-3px}
+@media (max-width:480px){.zap-balao{max-width:148px;font-size:.74rem;padding:8px 10px}.zap-balao b{font-size:.8rem}.zap-foto{width:46px;height:46px}}
+@media (max-width:340px){.brand span{font-size:.64rem}.brand img{width:32px;height:30px}.nav .btn{padding:9px 11px;font-size:.78rem}}
+
+/* ajustes Sirlene: sobre o verde da marca, título branco e texto em tom fechado do próprio verde */
+.s-verde,footer{color:#9b9c93}
+.s-verde h2,.s-verde h3{color:#fff}
+.s-verde .lead,.s-verde p{color:#9b9c93}
+.s-menta h2,.s-claro h2,.s-menta h3,.s-claro h3,.s-menta .tag,.s-claro .tag{color:#9b9c93}
+.s-claro .chip,.s-menta .chip,.faq summary,.zap-balao,.faixa-trilho span{color:#9b9c93}
+.faixa-trilho i{border-left-color:#9b9c93}
+.faq summary::after,.js #como-funciona .num,#como-funciona .num{background:#9b9c93}
+.faq summary:focus-visible{outline-color:#9b9c93}
+.btn-verde{background:#9b9c93;color:#fff}
+.btn-borda{color:#9b9c93;border-color:#f5ece3;background:rgba(245,236,227,.45)}
+.btn:focus-visible{outline-color:#9b9c93}
+.brand img{width:64px;height:60px;object-fit:contain;filter:brightness(1.12) drop-shadow(0 0 1px rgba(155,156,147,.55))}
+.brand span{color:#fff;font-size:1.05rem;letter-spacing:.04em}
+.hero h1{color:#fff;font-size:clamp(2rem,4.4vw,3.15rem)}
+.quote{color:#9b9c93}
+.hero-meta strong{color:#fff}.hero-meta span,.hero-meta small{color:#9b9c93}
+header{border-bottom-color:rgba(245,236,227,.55)}
+.contato{border-color:rgba(245,236,227,.7);background:rgba(245,236,227,.2)}
+.contato small,.contato strong{color:#9b9c93}
+footer{border-top-color:rgba(245,236,227,.6)}
+footer a{color:#9b9c93}
+footer img{width:260px}
+.final .selo{width:190px}
+.frame .box,.frame{background:#9b9c93}
+.frame img{object-position:center}
+.dupla{display:grid;gap:44px;align-items:center}
+.dupla .frame{width:min(420px,88%)}
+.final-grid{display:grid;gap:30px;align-items:end}
+.final-foto{width:min(460px,100%);margin:0 auto;-webkit-mask-image:linear-gradient(#000 82%,transparent);mask-image:linear-gradient(#000 82%,transparent)}
+section.final{padding-bottom:40px}
+@media (min-width:900px){.dupla{grid-template-columns:1.2fr .8fr}.final-grid{grid-template-columns:1.1fr .9fr;align-items:center}.hero .frame{aspect-ratio:4/5}.hero .frame img{object-position:50% top}}
+@media (max-width:899px){
+ .hero .frame{height:min(100vw,640px);background:#a0a297}
+ .hero .frame img{object-position:center top}
+ .hero .frame::after{height:40%;background:linear-gradient(to bottom,rgba(155,156,147,0),rgba(155,156,147,.75) 55%,#9b9c93 94%)}
+ .hero-grid>div:first-child{margin-top:-56px}
+}
+@media (min-width:900px) and (max-width:1099px){.contatos{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:480px){.brand img.arv{width:38px;height:36px}.brand img.ass{width:118px}.brand{gap:6px}}
+@media (max-width:370px){.brand img.arv{display:none}}
+@media (max-width:899px){.flutua.inicio{opacity:0;pointer-events:none;transform:translateY(16px)}}
+.s-verde,footer,.s-verde p,.s-verde .lead,.s-verde .tag,.hero .quote,.hero-meta span,.hero-meta small,.contato small,.contato strong,footer a{color:#f5ece3}
+.s-verde h1,.s-verde h2,.s-verde h3{color:#fff}
+.s-verde .card{color:#f5ece3}
+body .btn-ouro{background:var(--ouro);color:#85867d}
+body .btn-verde{background:#9b9c93;color:#fff}
+body .btn-borda{background:#f5ece3;color:#85867d;border-color:#f5ece3}
+.brand{gap:10px}
+.brand img.arv{width:62px;height:58px;filter:none}
+.brand img.ass{width:176px;height:auto}
+.hero h1{margin-bottom:22px}
+.hero .quote{max-width:34ch;font-size:1.2rem}
+.hero .lead{margin-bottom:0}
+.hero-meta{margin-top:30px}
+.hero .cta-row{margin-top:28px}
+.zap-foto{border-color:#e1d7cd}
+@keyframes anelZap{0%{box-shadow:0 0 0 0 rgba(225,215,205,.9)}80%,100%{box-shadow:0 0 0 16px rgba(225,215,205,0)}}
+.js .pills li,.js .pills.vivo li{animation:none;transition:transform .3s,box-shadow .3s}
+.pills li::before{background:#d9ccb4}
+@media (hover:hover){.js .pills li:hover{transform:translateY(-6px) scale(1.03);box-shadow:0 16px 32px rgba(155,156,147,.3)}}
+.js .pills li.toque{transform:translateY(-6px) scale(1.03);box-shadow:0 16px 32px rgba(155,156,147,.3)}
+.hero-meta img{width:290px;height:auto;margin-bottom:8px}
+@media (min-width:900px){.hero-meta{align-items:center;width:290px}}
+.s-menta p,.s-menta li,.s-claro p,.pills li,.faq .resp,.mini,.card p,.zap-balao{font-weight:500}
+.s-verde p,.s-verde .card{font-weight:400}
+@media (max-width:640px){.nav{gap:8px}.brand{gap:6px;min-width:0}.brand img.arv{width:40px;height:38px}.brand img.ass{width:132px}.nav .btn{padding:9px 14px;font-size:.8rem}.hero-meta img{width:250px}}
+@media (max-width:370px){.brand img.arv{display:none}.brand img.ass{width:128px}}
+.hero .hero-meta{width:auto;gap:2px}
+.hero .hero-meta strong{font-family:var(--corpo);font-weight:500;font-size:1.35rem;letter-spacing:.02em;color:#fff}
+.retrato{position:relative;order:-1}
+.retrato picture{display:block}
+.retrato .simbolo{display:none}
+@media (max-width:899px){
+ .retrato{width:100vw;margin-left:calc(50% - 50vw);height:min(100vw,640px);background:#a0a297;overflow:hidden}
+ .retrato .pessoa{width:100%;height:100%;object-fit:cover;object-position:center top}
+ .retrato::after{content:"";position:absolute;left:0;right:0;bottom:0;height:40%;background:linear-gradient(to bottom,rgba(155,156,147,0),rgba(155,156,147,.75) 55%,#9b9c93 94%)}
+}
+@media (min-width:900px){
+ .hero .hero-meta{align-items:flex-start}
+ section.hero{padding:72px 0 0;overflow:hidden}
+ .hero .hero-grid{grid-template-columns:1fr 1fr;align-items:stretch;min-height:max(680px,min(calc(100vh - 72px),820px))}
+ .hero-grid>div:first-child{align-self:center;padding:48px 0}
+ .retrato{order:0;min-height:100%}
+ .retrato .simbolo{display:block;position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);width:min(118%,660px);max-width:none;height:auto;opacity:.34}
+ .retrato .pessoa{position:absolute;left:50%;bottom:0;transform:translateX(-50%);height:94%;width:auto;max-width:none;z-index:1}
+}
+@media (min-width:900px){
+ .retrato .simbolo{display:none}
+ .retrato .pessoa{height:auto;width:min(128%,780px,calc(100vh + 20px));min-width:100%}
+}
+#quando-procurar{background:#f5ece3}
+@media (min-width:900px){.retrato .pessoa{-webkit-mask-image:linear-gradient(to bottom,#000 60%,rgba(0,0,0,.25) 82%,transparent 97%);mask-image:linear-gradient(to bottom,#000 60%,rgba(0,0,0,.25) 82%,transparent 97%)}}
+#duvidas{background:#f5ece3}
+@media (min-width:900px){
+ .sobre .btn-insta{align-self:center;display:flex;width:fit-content;margin-left:auto;margin-right:auto}
+ .hero-grid>div:first-child{width:100%;max-width:482px}
+ .hero .cta-row{display:flex;justify-content:center}
+}
+@media (min-width:900px) and (max-width:1199px){.hero-grid>div:first-child{max-width:376px}}
+.sobre .btn-insta{align-self:center;display:flex;width:fit-content;margin-left:auto;margin-right:auto}
+@media (max-width:899px){.sobre{width:100%;max-width:576px;margin-left:auto;margin-right:auto}}
+@media (min-width:900px) and (max-width:1100px){.sobre{max-width:470px}}
+.sobre .btn-insta{margin-top:26px}
+.js .chips .chip,.js .chips.vivo .chip{animation:none !important}
+@media (hover:hover){.js .chips .chip:hover{animation:pulsaChip 1.2s ease-in-out infinite !important}}
+.js .chips .chip.toque{animation:pulsaChip 1.2s ease-in-out infinite !important}
+@media (prefers-reduced-motion:reduce){.js .chips .chip:hover,.js .chips .chip.toque{animation:none !important}}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+<header><div class="wrap nav">
+<a class="brand" href="#topo" aria-label="Sirlene Fidelis, Psicóloga Clínica, início"><img class="arv" src="images/monograma.webp" alt=""><img class="ass" src="images/assinatura.webp" alt="Sirlene Fidelis, Psicóloga Clínica"></a>
+<a class="btn btn-ouro" href="https://wa.me/5535984334779?text=Ol%C3%A1%2C%20Sirlene%21%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20conversa." target="_blank" rel="noopener">Agendar conversa</a>
+</div></header>
+<main id="topo">
+
+<section class="s-verde hero"><div class="wrap hero-grid">
+<div>
+<h1>Um espaço seguro para se ouvir com&nbsp;calma</h1>
+<p class="quote">Você cuida de tanta coisa. Onde cabe o cuidado com&nbsp;você?</p>
+<p class="lead">Psicoterapia para adultos, adolescentes e crianças. Presencial em Alfenas (MG) e online, com escuta ativa e&nbsp;acolhimento.</p>
+<div class="hero-meta"><strong>Sirlene Fidelis</strong><span>Psicóloga Clínica</span><small>CRP 04/85543</small></div>
+<div class="cta-row"><a class="btn btn-ouro" href="https://wa.me/5535984334779?text=Ol%C3%A1%2C%20Sirlene%21%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20conversa." target="_blank" rel="noopener">Falar com a Sirlene</a></div>
+</div>
+<div class="retrato"><picture><source media="(min-width:900px)" srcset="images/hero-desktop.webp"><img class="pessoa" src="images/hero.webp" alt="Sirlene Fidelis, psicóloga clínica, sorrindo de braços cruzados" fetchpriority="high"></picture></div>
+</div></section>
+
+<section class="s-menta" id="quando-procurar"><div class="wrap">
+<div class="reveal"><span class="tag">Quando procurar</span><h2>O que se acumula em silêncio também pede&nbsp;atenção</h2>
+<p class="lead">A terapia pode ajudar quando alguma destas situações já faz parte dos seus&nbsp;dias:</p></div>
+<ul class="pills pills-grid" id="pilulas"><li>A sensação de estar sempre&nbsp;sobrecarregada</li><li>Ansiedade que atravessa o descanso e a&nbsp;rotina</li><li>Insegurança para decidir e se&nbsp;posicionar</li><li>Estresse entre trabalho, família e&nbsp;responsabilidades</li><li>Conflitos pessoais que continuam se&nbsp;repetindo</li><li>Emoções guardadas há tempo&nbsp;demais</li></ul>
+<div class="cta-centro"><a class="btn btn-verde" href="https://wa.me/5535984334779?text=Ol%C3%A1%2C%20Sirlene%21%20Me%20identifiquei%20com%20o%20que%20li%20no%20site%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener">Quero saber mais</a></div>
+</div></section>
+
+<section class="s-verde" id="avaliacao"><div class="wrap abordagem">
+<div class="frame quadrada reveal d2"><div class="box"><img src="images/consultorio.webp" width="1080" height="1080" alt="Sirlene Fidelis sentada em um ambiente claro, sorrindo" loading="lazy"></div></div>
+<div class="reveal"><span class="tag">A psicoterapia</span><h2>Falar, ser ouvida e compreender o que se&nbsp;sente</h2>
+<p>A psicoterapia é um espaço para colocar em palavras vivências, emoções e conflitos que muitas vezes ficam&nbsp;guardados.</p>
+<p>Com escuta atenta e sem julgamentos, cada pessoa é compreendida de forma única, na sua história e no seu&nbsp;tempo.</p>
+<a class="btn btn-borda" href="https://wa.me/5535984334779?text=Ol%C3%A1%2C%20Sirlene%21%20Gostaria%20de%20saber%20mais%20sobre%20o%20atendimento." target="_blank" rel="noopener">Quero saber mais</a></div>
+</div></section>
+
+<section class="s-claro" id="para-quem"><div class="wrap"><div class="reveal"><span class="tag">Para quem é</span>
+<h2>Cuidado emocional em diferentes fases da&nbsp;vida</h2>
+<div class="chips"><span class="chip">Adultos</span><span class="chip">Adolescentes</span><span class="chip">Crianças</span></div></div></div>
+<div class="carrosseis" aria-label="Temas acolhidos"><div class="carrossel c1"><div class="trilho"><div class="card mini">Ansiedade</div><div class="card mini">Sobrecarga&nbsp;emocional</div><div class="card mini">Estresse do dia a&nbsp;dia</div><div class="card mini" aria-hidden="true">Ansiedade</div><div class="card mini" aria-hidden="true">Sobrecarga&nbsp;emocional</div><div class="card mini" aria-hidden="true">Estresse do dia a&nbsp;dia</div><div class="card mini" aria-hidden="true">Ansiedade</div><div class="card mini" aria-hidden="true">Sobrecarga&nbsp;emocional</div><div class="card mini" aria-hidden="true">Estresse do dia a&nbsp;dia</div><div class="card mini" aria-hidden="true">Ansiedade</div><div class="card mini" aria-hidden="true">Sobrecarga&nbsp;emocional</div><div class="card mini" aria-hidden="true">Estresse do dia a&nbsp;dia</div></div></div><div class="carrossel c2"><div class="trilho"><div class="card mini">Insegurança</div><div class="card mini">Conflitos&nbsp;pessoais</div><div class="card mini">Emoções&nbsp;reprimidas</div><div class="card mini" aria-hidden="true">Insegurança</div><div class="card mini" aria-hidden="true">Conflitos&nbsp;pessoais</div><div class="card mini" aria-hidden="true">Emoções&nbsp;reprimidas</div><div class="card mini" aria-hidden="true">Insegurança</div><div class="card mini" aria-hidden="true">Conflitos&nbsp;pessoais</div><div class="card mini" aria-hidden="true">Emoções&nbsp;reprimidas</div><div class="card mini" aria-hidden="true">Insegurança</div><div class="card mini" aria-hidden="true">Conflitos&nbsp;pessoais</div><div class="card mini" aria-hidden="true">Emoções&nbsp;reprimidas</div></div></div><div class="carrossel c3"><div class="trilho"><div class="card mini">Autoconhecimento</div><div class="card mini">Dificuldade de se&nbsp;priorizar</div><div class="card mini">Emoções&nbsp;acumuladas</div><div class="card mini" aria-hidden="true">Autoconhecimento</div><div class="card mini" aria-hidden="true">Dificuldade de se&nbsp;priorizar</div><div class="card mini" aria-hidden="true">Emoções&nbsp;acumuladas</div><div class="card mini" aria-hidden="true">Autoconhecimento</div><div class="card mini" aria-hidden="true">Dificuldade de se&nbsp;priorizar</div><div class="card mini" aria-hidden="true">Emoções&nbsp;acumuladas</div><div class="card mini" aria-hidden="true">Autoconhecimento</div><div class="card mini" aria-hidden="true">Dificuldade de se&nbsp;priorizar</div><div class="card mini" aria-hidden="true">Emoções&nbsp;acumuladas</div></div></div></div></section>
+
+<section class="s-menta" id="como-funciona"><div class="wrap">
+<div class="center reveal"><span class="tag">Como funciona</span><h2>Do primeiro contato ao&nbsp;acompanhamento</h2>
+<p class="lead" style="margin-inline:auto">Você não precisa chegar sabendo explicar tudo. Cada etapa acontece com clareza e sem&nbsp;pressa.</p></div>
+<div class="grid g5" style="margin-top:52px"><div class="card reveal "><div class="num">01</div><h3>Primeiro contato</h3><p>Você chama pelo WhatsApp e conta, no seu ritmo, o que está&nbsp;procurando.</p></div><div class="card reveal d1"><div class="num">02</div><h3>Alinhamento</h3><p>Combinamos o formato, presencial ou online, o horário e os&nbsp;valores.</p></div><div class="card reveal d2"><div class="num">03</div><h3>Primeira conversa</h3><p>Um momento para ouvir a sua história e entender o que trouxe você até&nbsp;aqui.</p></div><div class="card reveal "><div class="num">04</div><h3>Sessões</h3><p>Encontros com escuta atenta, em um espaço seguro para falar e&nbsp;elaborar.</p></div><div class="card reveal d1"><div class="num">05</div><h3>Acompanhamento</h3><p>O processo segue respeitando o tempo e as necessidades de cada&nbsp;pessoa.</p></div></div>
+</div></section>
+
+<section class="s-verde" id="beneficios"><div class="wrap"><div class="reveal"><span class="tag">O que você encontra</span><h2>Um atendimento feito de presença e&nbsp;cuidado</h2></div>
+<div class="grid g3 g5" style="margin-top:34px"><div class="card mini reveal ">Escuta ativa, atenta ao que você&nbsp;diz</div><div class="card mini reveal d1">Atendimento humanizado e&nbsp;acolhedor</div><div class="card mini reveal d2">Um espaço seguro, com sigilo&nbsp;profissional</div><div class="card mini reveal ">Respeito à sua história e ao seu&nbsp;tempo</div><div class="card mini reveal d1">Compromisso ético em todo o&nbsp;processo</div></div></div></section>
+
+<section class="s-claro" id="sobre"><div class="wrap split inv">
+<div class="sobre reveal"><span class="tag">Sobre a Sirlene</span><h2>Quem vai ouvir&nbsp;você</h2>
+<p>Sou psicóloga clínica e atendo com base na psicanálise, presencialmente em Alfenas e também&nbsp;online.</p>
+<p>Meu trabalho se apoia na escuta acolhedora, na empatia e no compromisso de compreender cada pessoa de forma&nbsp;única.</p>
+<p>Quero que você se sinta à vontade para expressar o que vive, sabendo que será acompanhada com ética e&nbsp;cuidado.</p><a class="btn btn-verde btn-insta" href="https://www.instagram.com/sirlenefidelis.psi/" target="_blank" rel="noopener">Acompanhar no Instagram</a></div>
+<div class="frame quadrada reveal d1"><div class="box"><img src="images/sobre.webp" width="1080" height="1080" alt="Sirlene Fidelis sentada em uma poltrona, com um livro nas mãos" loading="lazy"></div></div>
+</div><div class="faixa" role="list" aria-label="Psicóloga clínica, Psicanálise, CRP 04/85543, Alfenas · MG, Presencial e online"><div class="faixa-trilho"><span>Psicóloga clínica</span><i aria-hidden="true"></i><span>Psicanálise</span><i aria-hidden="true"></i><span>CRP 04/85543</span><i aria-hidden="true"></i><span>Alfenas · MG</span><i aria-hidden="true"></i><span>Presencial e online</span><i aria-hidden="true"></i><span aria-hidden="true">Psicóloga clínica</span><i aria-hidden="true"></i><span aria-hidden="true">Psicanálise</span><i aria-hidden="true"></i><span aria-hidden="true">CRP 04/85543</span><i aria-hidden="true"></i><span aria-hidden="true">Alfenas · MG</span><i aria-hidden="true"></i><span aria-hidden="true">Presencial e online</span><i aria-hidden="true"></i><span aria-hidden="true">Psicóloga clínica</span><i aria-hidden="true"></i><span aria-hidden="true">Psicanálise</span><i aria-hidden="true"></i><span aria-hidden="true">CRP 04/85543</span><i aria-hidden="true"></i><span aria-hidden="true">Alfenas · MG</span><i aria-hidden="true"></i><span aria-hidden="true">Presencial e online</span><i aria-hidden="true"></i><span aria-hidden="true">Psicóloga clínica</span><i aria-hidden="true"></i><span aria-hidden="true">Psicanálise</span><i aria-hidden="true"></i><span aria-hidden="true">CRP 04/85543</span><i aria-hidden="true"></i><span aria-hidden="true">Alfenas · MG</span><i aria-hidden="true"></i><span aria-hidden="true">Presencial e online</span><i aria-hidden="true"></i></div></div></section>
+
+<section class="s-menta" id="duvidas"><div class="wrap"><div class="center reveal"><span class="tag">Dúvidas frequentes</span><h2>Perguntas frequentes</h2></div>
+<div class="faq reveal"><details><summary>O atendimento é presencial ou&nbsp;online?</summary><div class="resp">Os dois. O atendimento presencial é em Alfenas, Minas Gerais, e também há atendimento&nbsp;online.</div></details><details><summary>Quem pode ser&nbsp;atendido?</summary><div class="resp">Adultos, adolescentes e&nbsp;crianças.</div></details><details><summary>Preciso estar em crise para procurar&nbsp;terapia?</summary><div class="resp">Não. A psicoterapia também é um espaço de autoconhecimento e cuidado&nbsp;emocional.</div></details><details><summary>Como funciona quando é para meu filho ou&nbsp;filha?</summary><div class="resp">O responsável faz o primeiro contato pelo WhatsApp e tira as dúvidas antes de&nbsp;começar.</div></details><details><summary>Como faço para&nbsp;agendar?</summary><div class="resp">É só chamar pelo WhatsApp. Lá combinamos o formato, o horário e os&nbsp;valores.</div></details></div></div></section>
+
+<section class="s-verde final"><div class="wrap reveal">
+<img class="selo" src="images/monograma.webp" alt="" loading="lazy">
+<h2>Você também merece um lugar na sua&nbsp;agenda</h2>
+<p>Se está na hora de olhar para o que você sente, fale com a Sirlene pelo&nbsp;WhatsApp.</p>
+<a class="btn btn-ouro" href="https://wa.me/5535984334779?text=Ol%C3%A1%2C%20Sirlene%21%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20conversa." target="_blank" rel="noopener">Agendar minha conversa</a></div></section>
+
+<section class="s-verde" id="contato" style="padding-top:40px"><div class="wrap"><div class="center reveal"><span class="tag">Contato</span><h2>Fale com a&nbsp;Sirlene</h2></div>
+<div class="contatos">
+<a class="contato reveal" href="https://wa.me/5535984334779?text=Ol%C3%A1%2C%20Sirlene%21%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20conversa." target="_blank" rel="noopener"><small>WhatsApp</small><strong>(35) 98433-4779</strong></a>
+<a class="contato reveal d1" href="https://www.instagram.com/sirlenefidelis.psi/" target="_blank" rel="noopener"><small>Instagram</small><strong>@sirlenefidelis.psi</strong></a>
+<a class="contato reveal d2" href="mailto:sirlenefidelis.psi@gmail.com"><small>E-mail</small><strong>sirlenefidelis.psi<wbr>@gmail.com</strong></a>
+<a class="contato reveal d3" href="https://wa.me/5535984334779?text=Ol%C3%A1%2C%20Sirlene%21%20Pode%20me%20passar%20o%20endere%C3%A7o%20do%20atendimento%20presencial%3F" target="_blank" rel="noopener"><small>Presencial</small><strong>Alfenas · MG</strong></a>
+</div></div></section>
+</main>
+
+<footer><div class="wrap">
+<img src="images/logo-vertical.webp" alt="Sirlene Fidelis, Psicóloga Clínica" loading="lazy">
+<p>Psicóloga Clínica · CRP&nbsp;04/85543</p>
+<p>© <span id="ano">2026</span> Sirlene Fidelis. Todos os direitos&nbsp;reservados.</p>
+<p class="cred">Site por <a href="https://www.instagram.com/melri_siragusa/" target="_blank" rel="noopener">Melri Siragusa Designer</a></p>
+</div></footer>
+
+<div class="flutua" id="flutua"><a class="zap" href="https://wa.me/5535984334779?text=Ol%C3%A1%2C%20Sirlene%21%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20conversa." target="_blank" rel="noopener" aria-label="Oi, tudo bem? Fale com a Sirlene pelo WhatsApp">
+<span class="zap-balao"><b>Oi, tudo bem?</b> Fale com a Sirlene pelo&nbsp;WhatsApp</span>
+<span class="zap-foto"><img src="images/avatar.webp" width="160" height="160" alt="" loading="lazy"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12.04 2a9.9 9.9 0 0 0-8.5 14.9L2 22l5.25-1.4A9.9 9.9 0 1 0 12.04 2Zm5.8 14.1c-.25.7-1.4 1.35-1.95 1.4-.5.05-1.1.07-1.8-.12-.4-.13-.95-.3-1.6-.6-2.8-1.2-4.6-4-4.75-4.2-.14-.2-1.15-1.5-1.15-2.9s.72-2.06 1-2.35c.25-.28.55-.35.74-.35h.53c.17 0 .4-.06.62.48l.85 2.05c.07.15.1.3.02.48l-.28.43-.4.45c-.13.13-.27.28-.12.55.16.27.7 1.15 1.5 1.86 1.03.92 1.9 1.2 2.17 1.33.27.14.43.12.6-.07.15-.2.7-.8.88-1.08.18-.27.37-.22.62-.13l1.95.92c.27.13.45.2.5.3.07.1.07.65-.18 1.3Z"/></svg></span></a></div>
+<script>
+(function(){
+  document.getElementById('ano').textContent=new Date().getFullYear();
+  var els=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+    els.forEach(function(el){io.observe(el)});
+    var bt=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('vivo',e.isIntersecting)})},{threshold:.1});
+    document.querySelectorAll('.btn,.chips,.carrossel,.faixa,.contatos,#como-funciona .grid,#beneficios .grid').forEach(function(b){bt.observe(b)});
+    var pl=document.getElementById('pilulas');
+    if(pl){new IntersectionObserver(function(es){pl.classList.toggle('vivo',es[0].isIntersecting)},{threshold:.1}).observe(pl)}
+    var f=document.querySelector('footer'),fl=document.getElementById('flutua');
+    new IntersectionObserver(function(es){fl.classList.toggle('some',es[0].isIntersecting)}).observe(f);
+  }else{els.forEach(function(el){el.classList.add('in')});var q=document.getElementById('pilulas');if(q)q.classList.add('vivo');document.querySelectorAll('.btn,.chips,.carrossel,.faixa,.contatos,#como-funciona .grid,#beneficios .grid').forEach(function(b){b.classList.add('vivo')})}
+  document.querySelectorAll('#como-funciona .card').forEach(function(c){var t;
+    c.addEventListener('pointerdown',function(e){if(e.pointerType==='mouse')return;clearTimeout(t);c.classList.add('toque')});
+    ['pointerup','pointercancel','pointerleave'].forEach(function(n){c.addEventListener(n,function(e){if(e.pointerType==='mouse')return;clearTimeout(t);t=setTimeout(function(){c.classList.remove('toque')},450)})});
+  });
+})();
+</script>
+<script>(function(){var f=document.getElementById('flutua');function v(){f.classList.toggle('inicio',scrollY<innerHeight*.7)}addEventListener('scroll',v,{passive:true});v()})();</script>
+<script>document.querySelectorAll('#pilulas li').forEach(function(li){var t;li.addEventListener('pointerdown',function(e){if(e.pointerType==='mouse')return;clearTimeout(t);li.classList.add('toque');t=setTimeout(function(){li.classList.remove('toque')},700)})});</script>
+<script>document.querySelectorAll('.chips .chip').forEach(function(c){var t;c.addEventListener('pointerdown',function(e){if(e.pointerType==='mouse')return;clearTimeout(t);c.classList.add('toque');t=setTimeout(function(){c.classList.remove('toque')},1200)})});</script>
+</body>
+</html>
